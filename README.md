@@ -2,7 +2,11 @@
 
 **[Open the home page](https://patrickiben.github.io/generative-av-labs/)** · [Nebula](https://patrickiben.github.io/generative-av-labs/nebula.html) · [Biofeedback Nebula](https://patrickiben.github.io/generative-av-labs/biofeedback-nebula.html) · [Enter](https://patrickiben.github.io/generative-av-labs/enter.html) · [Chimera Synth](https://patrickiben.github.io/generative-av-labs/chimera.html) · [Detail Forge Analog](https://patrickiben.github.io/generative-av-labs/analog.html) · [Displacer](https://patrickiben.github.io/generative-av-labs/displacer.html) · [Field guide](https://patrickiben.github.io/generative-av-labs/field-guide.html)
 
-Browser instruments for light and sound. Each page runs in your browser. There is no helper app and no server, and your audio, MIDI and pictures never leave the browser. Nebula, Chimera Synth, Detail Forge Analog and Displacer use no model. Enter uses one, a depth estimate for your own picture, which downloads only when you ask.
+**Strike a drum in Nebula and watch twelve seconds of sound spiral out from the center.** In Displacer, move a slider and hear the resonances of one sound travel toward another as the spectrogram changes.
+
+The six instruments also let you walk through a photograph, shape a synth voice, add a separate layer of texture and use a heartbeat to animate a scene. Start with a demo or bring a recording, picture or MIDI controller to an instrument that accepts it.
+
+There is no helper app and no server, and your audio, MIDI and pictures never leave the browser. Nebula, Chimera Synth, Detail Forge Analog and Displacer use no model. Enter uses one, a depth estimate for your own picture, which downloads only when you ask.
 
 ![Nebula during the demo](docs/nebula.jpg)
 
