@@ -1,0 +1,32 @@
+:root {
+  color-scheme: dark;
+  --bg: #101525;
+  --ink: #eeedfb;
+  --muted: #b6b9cf;
+  --faint: #8d93ad;
+  --accent: #b8b7ff;
+  --line: rgba(191, 194, 236, 0.17);
+  --glass: rgba(24, 28, 46, 0.72);
+  --sheet: #1a2032;
+  --soft: rgba(184, 183, 255, 0.1);
+  --shadow: rgba(2, 6, 19, 0.45);
+  --good: #bfe8a6;
+  --warn: #f1cf8e;
+  --bad: #f4a3a3;
+  --demo: #e6c7a3;
+  --serif: var(--sans);   /* headings use the interface sans-serif, as on Body Signal Labs */
+  --sans: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-weight: 400; overflow: hidden; -webkit-font-smoothing: antialiased; }
+button, input, select { font: inherit; }
+button, a, input, select { touch-action: manipulation; }
+button { color: inherit; cursor: pointer; border: 0; background: none; }
+button:disabled { opacity: 0.45; cursor: default; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+button svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+a { color: var(--accent); }
+[hidden] { display: none !important; }

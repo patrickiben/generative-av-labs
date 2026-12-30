@@ -35,7 +35,7 @@ def script(*names):
 
 
 def page(out, title, description, scripts, theme="#101525", extra_css="", base=("kit.js", "shell.js", "gl.js")):
-    css = (SRC / "shell.css").read_text() + extra_css
+    css = (SRC / "base.css").read_text() + "\n" + (SRC / "shell.css").read_text() + extra_css
     html = HEAD.format(title=title, description=description, theme=theme, icon=ICON, css=css)
     html += '<body>\n<main class="scene" id="scene" aria-label="' + title + '">\n'
     html += '<canvas id="stage" role="img" aria-label="' + description + '"></canvas>\n</main>\n'
@@ -45,7 +45,7 @@ def page(out, title, description, scripts, theme="#101525", extra_css="", base=(
 
 
 def static(out, src, title, description):
-    css = (SRC / "shell.css").read_text() + (SRC / "site.css").read_text()
+    css = (SRC / "base.css").read_text() + "\n" + (SRC / "site.css").read_text()
     html = HEAD.format(title=title, description=description, theme="#101525", icon=ICON, css=css)
     html += (SRC / src).read_text()
     (ROOT / out).write_text(fill(html))

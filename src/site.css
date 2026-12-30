@@ -1,3 +1,7 @@
+.eyebrow { font-size: 10px; letter-spacing: 3.3px; color: var(--ink); text-transform: uppercase; margin: 0 0 17px; }
+@media (max-width: 860px) {
+  .eyebrow { font-size: 9px; letter-spacing: 2.6px; margin-bottom: 13px; }
+}
 
 /* home page and field guide; headings use the interface sans-serif, as on Body Signal Labs */
 html, body { height: auto; }
@@ -15,7 +19,7 @@ body.site { overflow: auto; background: radial-gradient(1400px 800px at 72% -10%
 .hero-title h1 span { white-space: nowrap; }   /* break between the phrases, never inside one */
 .home .hero-title h1 { max-width: 900px; margin: 0 auto; }   /* keeps the home heading's line breaks from its serif version */
 .hero-title p:last-child { color: var(--muted); font-size: 15px; margin: 14px auto 0; max-width: 560px; line-height: 1.55; }
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 18px; }
 .app-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 24px; background: var(--glass); backdrop-filter: blur(14px); text-decoration: none; color: inherit; box-shadow: 0 18px 70px var(--shadow); transition: transform 0.35s ease, border-color 0.35s ease; }
 .app-card:hover { transform: translateY(-4px); border-color: var(--accent); }
 .app-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; background: #0b0f1c; }
@@ -24,7 +28,7 @@ body.site { overflow: auto; background: radial-gradient(1400px 800px at 72% -10%
 .app-card p { font-size: 13px; line-height: 1.6; color: var(--muted); margin: 0 0 14px; }
 .app-card .go { font-size: 12px; color: var(--accent); }
 .tile a { color: var(--accent); }
-.strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 18px; }
+.strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 12px; margin-top: 18px; }
 .tile { border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px; background: rgba(24, 28, 46, 0.55); }
 .tile .k { font-size: 9px; letter-spacing: 1.8px; text-transform: uppercase; color: var(--muted); }
 .tile b { display: block; font-family: var(--sans); font-weight: 400; font-size: 20px; letter-spacing: -0.3px; margin: 7px 0 5px; }
@@ -49,4 +53,21 @@ body.site { overflow: auto; background: radial-gradient(1400px 800px at 72% -10%
   .site-head { margin-bottom: 28px; }
   .guide section { padding: 18px 16px; }
   .guide td, .guide th { padding-right: 8px; }
+}
+
+.site-head { flex-wrap: wrap; }
+.site-brand svg { flex: none; }
+.site-nav { flex-wrap: wrap; }
+.site-nav a { display: inline-flex; align-items: center; justify-content: center; }
+.guide { overflow-wrap: anywhere; }
+@media (max-width: 720px) {
+  .site-head { flex-direction: column; align-items: stretch; }
+  .site-brand { align-self: flex-start; }
+  .site-nav { justify-content: flex-start; gap: 6px; }
+  .site-nav a { min-height: 44px; padding: 9px 12px; }
+  .statechip { white-space: normal; }
+  .statechip i { flex: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001s !important; transition-duration: 0.001s !important; }
 }
